@@ -61,7 +61,7 @@ export class ApiService {
     typeof window !== 'undefined' &&
     window.location.hostname !== 'localhost' &&
     window.location.hostname !== '127.0.0.1'
-      ? 'https://enterprise-digital-experience-dashboard.onrender.com'
+      ? 'https://enterprise-digital-experience-dashboard-2.onrender.com'
       : '';
 
   getLiveness(): Observable<HealthResult> {
